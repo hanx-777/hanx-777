@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="250" viewBox="0 0 960 250" fill="none">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="960" y2="250" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#F6F2EA"/><stop offset="1" stop-color="#F0D8CB"/></linearGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#D6CEC0" opacity="0.7"/></pattern>
+<clipPath id="card"><rect x="1" y="1" width="958" height="248" rx="18"/></clipPath>
+<clipPath id="t0"><rect x="308.0" y="146" height="30" width="0"><animate attributeName="width" dur="12s" repeatCount="indefinite" calcMode="linear" keyTimes="0.000;0.100;0.303;0.333;1.000" values="0;344;344;0;0"/></rect></clipPath>
+<clipPath id="t1"><rect x="264.4" y="146" height="30" width="0"><animate attributeName="width" dur="12s" repeatCount="indefinite" calcMode="linear" keyTimes="0.000;0.333;0.433;0.637;0.667;1.000" values="0;0;431;431;0;0"/></rect></clipPath>
+<clipPath id="t2"><rect x="329.9" y="146" height="30" width="0"><animate attributeName="width" dur="12s" repeatCount="indefinite" calcMode="linear" keyTimes="0.000;0.667;0.767;0.970;1.000" values="0;0;300;300;0"/></rect></clipPath>
+</defs>
+<g clip-path="url(#card)">
+<rect width="960" height="250" fill="url(#bg)"/>
+<rect width="960" height="250" fill="url(#dots)"/>
+<path d="M0 196 C 120 168, 240 224, 360 200 S 600 168, 720 198 S 880 222, 960 190 L960 250 L0 250 Z" fill="#C96442" fill-opacity="0.20"/>
+<path d="M0 216 C 140 190, 260 240, 400 218 S 640 192, 760 220 S 900 238, 960 214 L960 250 L0 250 Z" fill="#C96442" fill-opacity="0.36"/>
+</g>
+<text x="480.0" y="86" text-anchor="middle" font-family="Georgia, 'Times New Roman', 'Songti SC', serif" font-size="46" font-weight="700" fill="#1F1D1A">Welcome to my profile!</text>
+<text x="480.0" y="120" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="500" fill="#575046">lxw · @hanx-777 — AI Agent &amp; Full-Stack Builder</text>
+<g clip-path="url(#t0)"><text x="308.0" y="168" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="600" fill="#B85335" xml:space="preserve">$ building verifiable AI agents</text></g>
+<g clip-path="url(#t1)"><text x="264.4" y="168" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="600" fill="#B85335" xml:space="preserve">$ shipping local-first Chrome MV3 tools</text></g>
+<g clip-path="url(#t2)"><text x="329.9" y="168" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="600" fill="#B85335" xml:space="preserve">$ writing down what I learn</text></g>
+<rect x="1" y="1" width="958" height="248" rx="18" stroke="#DDD4C5" stroke-width="1.4"/>
+</svg>

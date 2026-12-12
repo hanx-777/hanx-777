@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="72" viewBox="0 0 960 72" fill="none">
+  <rect x="1" y="1" width="958" height="70" rx="14" fill="#F6F2EA" stroke="#DDD4C5" stroke-width="1.2" />
+  <circle cx="32" cy="36" r="5" fill="#C96442" />
+  <text x="48" y="40" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-style="italic" fill="#3B3530">
+    “Build things that can be inspected, executed, and trusted.”
+  </text>
+  <text x="928" y="40" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" fill="#786F64">
+    HANX-777 · WARM EDITORIAL EDITION
+  </text>
+</svg>
