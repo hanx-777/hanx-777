@@ -38,10 +38,9 @@
 
 ### Recent Writing · 最新文章
 
-<!-- BLOG-POST-LIST:START -->
-- [Hello World：我的技术主线、开源项目与工程写作计划](https://hanx-777.github.io/posts/welcome-and-roadmap/) — `2026-12-12`
-- [从 OpenMAIC 到 MAGIC：用 Pyodide WASM 与可溯源 RAG 构建可验证编程教育智能体](https://hanx-777.github.io/posts/magic-verifiable-ai-education/) — `2026-12-11`
-- [零 API Key 纯 DOM 驱动：PromptQueue 与 HiddenFind 浏览器扩展工程实践](https://hanx-777.github.io/posts/zero-backend-chrome-mv3-engineering/) — `2026-12-10`
+<!-- BLOG-POST-LIST:START --><li><a href='https://hanx-777.github.io/posts/welcome-and-roadmap/'>Hello World：我的技术主线、开源项目与工程写作计划</a> — <code>2026-12-12</code></li>
+<li><a href='https://hanx-777.github.io/posts/magic-verifiable-ai-education/'>从 OpenMAIC 到 MAGIC：用 Pyodide WASM 与可溯源 RAG 构建可验证编程教育智能体</a> — <code>2026-12-11</code></li>
+<li><a href='https://hanx-777.github.io/posts/zero-backend-chrome-mv3-engineering/'>零 API Key 纯 DOM 驱动：PromptQueue 与 HiddenFind 浏览器扩展工程实践</a> — <code>2026-12-10</code></li>
 <!-- BLOG-POST-LIST:END -->
 
 <p align="center">
