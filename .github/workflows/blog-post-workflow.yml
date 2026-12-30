@@ -22,7 +22,6 @@ jobs:
         with:
           feed_list: "https://hanx-777.github.io/rss.xml"
           max_post_count: 5
-          template: "<li><a href='$url'>$title</a> — <code>$date</code></li>$newline"
+          template: "- [$title]($url) — `$date`$newline"
           date_format: "UTC:yyyy-mm-dd"
-          disable_html_encoding: true
           commit_message: "chore: sync latest blog posts"
