@@ -52,9 +52,8 @@
 
 ### Technical Writing · 深度笔记
 
-<!-- BLOG-POST-LIST:START -->
-- [CovRA (ICLR 2027) 深度拆解：LoRA 秩分配中的响应重叠、α/r 缩放陷阱与条件边际增益](https://hanx-777.github.io/posts/covra-iclr-2027/) — `2026-12-30`
-- [上游 PR 源码解剖：Docling (#6390) OOXML 盒式公式解析与 DeerFlow (#9946) CRLF 安全扫描绕过](https://hanx-777.github.io/posts/oss-prs-docling-and-deerflow/) — `2026-12-30`
+<!-- BLOG-POST-LIST:START -->- [CovRA &lpar;ICLR 2027&rpar; 深度拆解：LoRA 秩分配中的响应重叠、α/r 缩放陷阱与条件边际增益](https://hanx-777.github.io/posts/covra-iclr-2027/) — `2026-12-30`
+- [上游 PR 源码解剖：Docling &lpar;#6390&rpar; OOXML 盒式公式解析与 DeerFlow &lpar;#9946&rpar; CRLF 安全扫描绕过](https://hanx-777.github.io/posts/oss-prs-docling-and-deerflow/) — `2026-12-30`
 - [从 OpenMAIC 到 MAGIC：用 Pyodide WASM 与可溯源 RAG 构建可验证编程教育智能体](https://hanx-777.github.io/posts/magic-verifiable-ai-education/) — `2026-12-11`
 - [零 API Key 纯 DOM 驱动：PromptQueue 与 HiddenFind 浏览器扩展工程实践](https://hanx-777.github.io/posts/zero-backend-chrome-mv3-engineering/) — `2026-12-10`
 <!-- BLOG-POST-LIST:END -->
